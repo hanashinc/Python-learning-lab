@@ -75,3 +75,99 @@ if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
     print(f'Final price of ticket: {final_price:.2f}')   
 else:
     print('Ticket booking failed due to restrictions')
+#workshop 2
+email = 'alice.johnson@company.com'
+print(f'Email: {email}')
+
+at_position = email.find('@')
+print(f'Position of @: {at_position}')
+
+username = email[:at_position]
+print(f'Username: {username}')
+
+has_at = '@' in email
+print(f'Has @ symbol: {has_at}')
+
+has_com = '.com' in email
+print(f'Has .com: {has_com}')
+
+messy_name = '  sARaH dAVis  '
+print(f"Original name: '{messy_name}'")
+
+clean_name = messy_name.strip().title()
+print(f"Cleaned name: '{clean_name}'")
+
+messy_email = '  SARAH.DAVIS@COMPANY.COM  '
+clean_email = messy_email.strip().lower()
+print(f"Original email: '{messy_email}'")
+print(f"Cleaned email: '{clean_email}'")
+
+name_badge = clean_name.upper()
+print(f'Name badge: {name_badge}')
+
+job_title = 'sOFTWARE ENGINEER'
+clean_title = job_title.capitalize()
+print(f'Job title: {clean_title}')
+
+at_pos = clean_email.find('@')
+email_user = clean_email[:at_pos]
+
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
+
+display_name = email_user.replace('.', ' ').title()
+print(f'Display name: {display_name}')
+
+phone = '123-456-7890'
+phone_clean = phone.replace('-', '')
+print(f'Phone with dashes: {phone}')
+print(f'Phone without dashes: {phone_clean}')
+
+full_address = '123 Main Street, Springfield, IL'
+address_parts = full_address.split(', ')
+print(f'Address parts: {address_parts}')
+
+rejoined = ' | '.join(address_parts)
+print(f'Rejoined: {rejoined}')
+
+employee_code = 'EMP-2024-SD'
+starts_with_emp = employee_code.startswith('EMP')
+ends_with_com = clean_email.endswith('.com')
+
+print(f'Code: {employee_code}')
+print(f'Starts with EMP: {starts_with_emp}')
+print(f'Clean email: {clean_email}')
+print(f'Ends with .com: {ends_with_com}')
+
+badge_is_upper = name_badge.isupper()
+print(f'Badge is uppercase: {badge_is_upper}')
+
+email_is_lower = clean_email.islower()
+print(f'Email is lowercase: {email_is_lower}')
+
+dot_count = clean_email.count('.')
+dash_count = employee_code.count('-')
+#bill spliter
+running_total = 0
+
+num_of_friends = 4
+
+appetizers = 37.89
+main_courses = 57.34
+desserts = 39.39
+drinks = 64.11
+
+running_total += appetizers + main_courses + desserts + drinks
+print(f'Total bill so far: {running_total:.2f}')
+
+tip = running_total * 0.25
+print(f'Tip amount: {tip:.2f}')
+
+running_total += tip
+print(f'Total with tip: {running_total:.2f}')
+
+final_bill = running_total / num_of_friends
+print(f'Bill per person: {final_bill:.2f}')
+
+each_pays = round(final_bill, 2)
+print('Each person pays:', each_pays)
